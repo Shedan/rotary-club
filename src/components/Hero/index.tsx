@@ -105,7 +105,8 @@ const Hero = () => {
             playsInline
             className="h-full w-full object-cover"
           >
-            <source src="/videos/hero-bg.mp4" type="video/mp4" />
+            <source src="/videos/background-video.mp4" type="video/mp4" />
+            <source src="https://videos.pexels.com/video-files/12399522/pexels-video-12399522-1920x1080-30fps.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
           <div className="absolute inset-0 bg-black/50"></div>
