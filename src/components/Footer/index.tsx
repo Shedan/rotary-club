@@ -140,7 +140,7 @@ const Footer = () => {
                   Our Mission
                 </h2>
                 <p className="text-body-color dark:text-body-color-dark text-base font-medium leading-relaxed">
-                  "Where business leaders connect and serve on a voluntary basis to improve lives of those in need."
+                  &ldquo;Where business leaders connect and serve on a voluntary basis to improve lives of those in need.&rdquo;
                 </p>
                 <div className="mt-6">
                   <Link

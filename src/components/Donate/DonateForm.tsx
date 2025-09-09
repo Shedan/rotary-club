@@ -70,7 +70,7 @@ const DonateForm = () => {
                 <option value="">General Fund</option>
                 <option value="education">Education Support</option>
                 <option value="healthcare">Healthcare Assistance</option>
-                <option value="children">Children's Projects</option>
+                <option value="children">Children&apos;s Projects</option>
                 <option value="community">Community Development</option>
               </select>
             </div>
