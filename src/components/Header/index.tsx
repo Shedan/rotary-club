@@ -32,16 +32,24 @@ const Header = () => {
       >
         <div className="container">
           <div className="relative -mx-4 flex items-center justify-between">
-            <div className="w-32 max-w-full px-4 xl:mr-12">
-              <Link href="/" className="header-logo block w-full">
+            <div className="flex items-center px-4 xl:mr-12">
+              <Link href="/" className="header-logo flex items-center space-x-2 lg:space-x-3">
                 <Image
-                  src="/images/logo/logo.avif"
+                  src="/images/logo/logo.png"
                   alt="Rotary Club Kyiv International Business"
-                  width={70}
-                  height={15}
-                  className="w-full"
+                  width={60}
+                  height={60}
+                  className="h-8 w-8 sm:h-10 sm:w-10 lg:h-12 lg:w-12 object-contain flex-shrink-0"
                   priority
                 />
+                <div className="flex flex-col">
+                  <span className="text-sm sm:text-base lg:text-lg font-bold text-white leading-tight">
+                    Rotary Club
+                  </span>
+                  <span className="text-xs sm:text-sm font-semibold text-white/90 leading-tight hidden sm:block">
+                    Kyiv International Business
+                  </span>
+                </div>
               </Link>
             </div>
             <div className="flex items-center justify-end pr-16 lg:pr-0 xl:pr-16 2xl:mr-10">

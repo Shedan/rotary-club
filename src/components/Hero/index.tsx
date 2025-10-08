@@ -12,7 +12,10 @@ const Hero = () => {
             <div className="w-full px-4">
               <div className="mx-auto max-w-[800px] text-center">
                 <h1 className="mb-5 text-3xl font-bold leading-tight text-white sm:text-4xl sm:leading-tight md:text-5xl md:leading-tight">
-                  Rotary Club Kyiv International Business
+                  <div className="flex flex-col items-center">
+                    <span>ROTARY CLUB</span>
+                    <span className="ml-8 sm:ml-12 md:ml-16 lg:ml-20">KYIV INTERNATIONAL BUSINESS</span>
+                  </div>
                 </h1>
                 <p className="mb-12 text-base leading-relaxed text-white/90 sm:text-lg md:text-xl">
                   Where business leaders connect and serve on a voluntary basis to improve lives of those in need.
